@@ -7,3 +7,4 @@ Her er der en oversigt over, hvad Wikien kommer til at indeholde:
 - Project management
 
 
+I want to say a big thanks to Almas for providing such a big amount of help, which definitely helped me out alot when making this project. 
